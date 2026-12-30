@@ -10,7 +10,9 @@
 
 Aim one way and look another. Steady a rifle with your other hand or fire both Enforcers independently.
 
-![Dual Enforcers held in two tracked hands on DM-Deck](images/dual-enforcers.jpg)
+![A tracked Flak Cannon on DM-ShangriLa with the player body turned off](images/weapon-only.jpg)
+
+*Weapon-only view on Shangri-La with the player body turned off.*
 
 - **Keep the original tournament.** Play the campaign and offline bot matches with UT3's maps and mutators.
 - **Get physical.** Swing your weapon for a close-range hit, feel shots through controller haptics and enable a tracked body if you want to see your arms and armor.
@@ -23,7 +25,7 @@ Use your controller as a pointer in the original UT3 menus. The optional 3D menu
 
 ![A corridor inside CTF-Strident as seen in the arena preview](images/map-preview.jpg)
 
-![An armored fighter standing in the 3D character preview](images/character-preview.jpg)
+![An armored fighter in the 3D preview beside the English bot selection menu](images/character-preview.jpg)
 
 See the [main-menu render resolution](images/main-menu-render-resolution.jpg) and the [pinned VR pause menu](images/in-match-vr-menu.jpg).
 
