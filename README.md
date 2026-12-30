@@ -1,6 +1,6 @@
 # UT3VR
 
-![Step into the arena. Two Enforcers in the foreground as a Link Gun exposes a rival's skeleton on DM-Deck](images/ut3vr-hero.jpg)
+![Step into the arena. Two Enforcers in the foreground as a Link Gun exposes a rival's skeleton on DM-Deck](images/ut3vr-hero.webp)
 
 **Your favorite arenas, at life size.** Raise the Shock Rifle with your own hands. Walk the corridors of Deck in room scale. Play the original Unreal Tournament 3 Black Edition campaign and Instant Action in stereoscopic PC VR.
 
@@ -10,7 +10,7 @@
 
 Aim one way and look another. Steady a rifle with your other hand or fire both Enforcers independently.
 
-![A tracked Flak Cannon on DM-ShangriLa with the player body turned off](images/weapon-only.jpg)
+![First-person view of a tracked Flak Cannon on DM-ShangriLa with the player body turned off](images/weapon-only.jpg)
 
 *Weapon-only view on Shangri-La with the player body turned off.*
 
