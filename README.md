@@ -8,7 +8,7 @@
 
 ## Your hands. Your aim.
 
-Aim one way and look another. Steady a rifle with your other hand or fire both Enforcers independently.
+Aim one way and look another. Steady a rifle with your other hand or pick up a second Enforcer. Each trigger fires the pistol in that hand, and the muzzle flash follows the shot. Pull both triggers to fire both pistols at once.
 
 ![First-person view of a tracked Flak Cannon on DM-ShangriLa with the player body turned off](images/weapon-only.jpg)
 
@@ -21,7 +21,7 @@ Aim one way and look another. Steady a rifle with your other hand or fire both E
 
 ## Before the first shot
 
-Use your controller as a pointer in the original UT3 menus. The optional 3D menu room lets you preview the next arena in stereo and see the character you pick standing beside the menu. It can also use custom maps and characters that UT3 loads.
+Use your controller as a pointer in the original UT3 menus. The optional 3D menu room keeps the arena preview behind the menu as you choose game settings, mutators and bots. A lit 3D figure stands beside the menu during player and bot selection. Turn it with the right stick. The stock character editor keeps its own backdrop inside the menu panel. The previews also work with custom maps and characters that UT3 loads.
 
 ![A corridor inside CTF-Strident as seen in the arena preview](images/map-preview.jpg)
 
@@ -33,16 +33,22 @@ The images are in-engine captures. Stereo scenes are shown from one eye so they 
 
 ## Installation
 
-The current build targets **Unreal Tournament 3 Black Edition for Windows on Steam**, build **7890077**, with a PC VR headset and motion controllers through OpenXR. You need your own game installation. The mod does not include the base game.
+**Steam is optional with UT3VR v0.7.** You need a working Windows installation of Unreal Tournament 3 and a PC VR headset with motion controllers through OpenXR. **Steam Black Edition build 7890077** is the tested reference. Other Windows builds use compatibility mode, and results vary by build. If your weapon files differ from the reference, the launcher may skip some supplemental model parts and log the details in `UT3VR/Runs/compatibility.log`.
 
 1. Close UT3 and start the OpenXR runtime for your headset.
 2. Extract the mod ZIP into your existing UT3 installation, next to `Binaries` and `UTGame`.
 3. Double-click `Start UT3VR.cmd` and open **VR** in the UT3 main menu.
 
-Under **VR → VR resolution**, select a render size from 720 to 2880 pixels per eye. Choose **Restart** in the main menu or **Apply and restart** in the VR pause menu. The launcher restarts UT3 at the selected size. Applying from the pause menu ends the current match.
+The current focus is offline play.
 
-The current focus is offline play. The game and screenshots come from Unreal Tournament 3 by Epic Games. UT3VR is an independent fan project.
+## VR graphics
+
+Under **VR → VR resolution**, select a render preset from **720 × 720** to **3840 × 3840** per eye. Choose **Restart** in the main menu or **Apply and restart** in the VR pause menu. Applying from the pause menu ends the current match. Optional **SMAA 1x** smooths edges during matches at any listed resolution, applies immediately and is off by default.
+
+v0.7 also fixes the missing terrain on the lower ramp in Ocean Relic and disables the depth-of-field effect that caused blur in one eye at the start of a match.
 
 ## Credits
+
+The game and screenshots come from Unreal Tournament 3 by Epic Games. UT3VR is an independent fan project.
 
 Built on the UE3 VR framework with DXVK for Direct3D 9 rendering. UT2004VR informed the motion-control design. [ue3-vr](https://github.com/univrsal/ue3-vr) · [DXVK](https://github.com/doitsujin/dxvk) · [UT2004VR](https://github.com/jmkokko/ut2004-vr)
